@@ -36,12 +36,11 @@ window.addEventListener('scroll',function (){
       }
 })
 
-// Slide troca de tela,
-let time = 3000,
-  currentImageIndex = 0,
-  images = document.querySelectorAll("#slider img")
-
-  max = images.length;
+/* Slide que troca a imagem a cada 3 segundos (só roda se houver #slider na página) */
+const time = 3000
+const images = document.querySelectorAll("#slider img")
+const max = images.length
+let currentImageIndex = 0
 
 function nextImage(){
 
@@ -63,4 +62,6 @@ function start(){
   }, time)
 }
 
-window.addEventListener("load", start)
+if (max > 0) {
+  window.addEventListener("load", start)
+}
