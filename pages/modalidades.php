@@ -69,7 +69,7 @@
                 <i class="fas fa-swimmer"></i>
                 <i class="fas fa-futbol left"></i>
                 <i class="fas fa-volleyball-ball right"></i>
-                <h3 class="title">Modalidaes</h3>
+                <h3 class="title">Modalidades</h3>
                 <p>Visa incrementar ações no meio esportivo e atividade física, com intuito de educar os participantes 
                     para uma vida mais ativa e ocupando o tempo livre com práticas saudáveis.</p>
                 <p>Promove o esporte em caráter sócio educativo, fundamentado na participação, 
@@ -84,7 +84,7 @@
                 <a href="#atletismo">Atletismo</a>
                 <a href="#basquete">Basquete</a>
                 <a href="#futebol_campo">Futebol de Campo</a>
-                <a href="#futsal">futsal</a>
+                <a href="#futsal">Futsal</a>
                 <a href="#handbol">Handbol</a>
                 <a href="#judo">Judô</a>
                 <a href="#natacao">Natação</a>

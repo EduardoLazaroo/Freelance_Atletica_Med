@@ -72,7 +72,7 @@
                 <p style="font-size: 17px; color: white; text-transform: uppercase;">Associação Atlética Acadêmica Akira Nakadaira</p>
             </div>
         </div>
-    </section class=><!-- banner principal -->
+    </section><!-- banner principal -->
 
     <!-- risco -->
     <section class="risco">
@@ -120,8 +120,8 @@
         <div class="container">
             <h2 class="title">Principais</h2>
             <p class="principal">
-                Nossa atletica é muito grande e temos muito a lhe apresentar, sendo assim separamos
-                <strong>três principais</strong> pesquisas em nossa pagina para você acessar!
+                Nossa atlética é muito grande e temos muito a lhe apresentar, sendo assim separamos
+                <strong>três principais</strong> pesquisas em nossa página para você acessar!
             </p>
             <div class="cards">
                 <div class="card">
@@ -165,14 +165,13 @@
             </p>
             <a
               href="https://www.instagram.com/medicinaunimar/" 
-              class="buttoninst"  target="_blank"><i class="fab fa-instagram"></i></i>Entrar em contato
+              class="buttoninst"  target="_blank"><i class="fab fa-instagram"></i>Entrar em contato
             </a>
         </div>
 
         <!---- links ---->
         <div class="links">
             <ul>
-              <!-- <li><i class="fas fa-phone-alt"></i> 43 999067168</li> -->
               <li><i class="fas fa-map-marker-alt"></i> Universidade Unimar - Marilia</li>
             </ul>
         </div>

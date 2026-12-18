@@ -138,7 +138,7 @@
             </p>
             <a
             href="https://www.instagram.com/medicinaunimar/" 
-            class="buttoninst"  target="_blank"><i class="fab fa-instagram"></i></i>Acessar Instagram
+            class="buttoninst"  target="_blank"><i class="fab fa-instagram"></i>Acessar Instagram
             </a>
         </div>
     </section><!-- Contact -->
@@ -151,12 +151,10 @@
         <div class="center">
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/azul_med1.png">
-                <!-- <h3 class="title">Adesivo</h3> -->
             </div>
             
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/trofeis.png">
-                <!-- <h3 class="title">Bata</h3> -->
             </div>
             <div class="clear"></div>
         </div>
@@ -166,12 +164,10 @@
         <div class="center">
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/azul_med2.jpg">
-                <!-- <h3 class="title">Adesivo</h3> -->
             </div>
             
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/mocas.jpg">
-                <!-- <h3 class="title">Bata</h3> -->
             </div>
             <div class="clear"></div>
         </div>
@@ -181,12 +177,10 @@
         <div class="center">
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/azul_med3.jpg">
-                <!-- <h3 class="title">Adesivo</h3> -->
             </div>
 
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/batukabutre.jpg">
-                <!-- <h3 class="title">Adesivo</h3> -->
             </div>
             <div class="clear"></div>
         </div>
@@ -195,12 +189,10 @@
         <div class="center">
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/azul_med4.jpg">
-                <!-- <h3 class="title">Adesivo</h3> -->
             </div>
             
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/jumed_5.png">
-                <!-- <h3 class="title">Bata</h3> -->
             </div>
             <div class="clear"></div>
         </div>
@@ -210,12 +202,10 @@
             
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/mascote.png">
-                <!-- <h3 class="title">Bata</h3> -->
             </div>
             
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/jumed_3.png">
-                <!-- <h3 class="title">Bata</h3> -->
             </div>
             <div class="clear"></div>
         </div>
@@ -224,11 +214,9 @@
         <div class="center">
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/beijo.png">
-                <!-- <h3 class="title">Adesivo</h3> -->
             </div>
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/fut_fem.png">
-                <!-- <h3 class="title">Adesivo</h3> -->
             </div>
             
             <div class="clear"></div>
@@ -238,12 +226,10 @@
         <div class="center">
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/jumed_2.png">
-                <!-- <h3 class="title">Bata</h3> -->
             </div>
             
             <div class="w50 left">
                 <img class="produtos" src="../images/eventos/futsal_fem_trofeu.png">
-                <!-- <h3 class="title">Bata</h3> -->
             </div>
             <div class="clear"></div>
         </div>
