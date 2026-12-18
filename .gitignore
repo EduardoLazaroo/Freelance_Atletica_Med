@@ -1,0 +1,7 @@
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# artes não usadas no site (mantidas apenas localmente)
+images/nao_usados/
