@@ -82,7 +82,7 @@ Com PHP instalado localmente, `php -S localhost:8080` também funciona. Os ícon
 
 ## Autor
 
-**Eduardo Lázaro** — [GitHub](https://github.com/EduardoLazaroo) · [LinkedIn](https://www.linkedin.com/in/eduardo-lazaro666/)
+**Eduardo Lázaro** — [GitHub](https://github.com/EduardoLazaroo) · [LinkedIn](https://www.linkedin.com/in/eduardo-lazaroo/)
 
 ## Licença
 
